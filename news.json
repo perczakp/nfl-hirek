@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-13T18:44:07.891Z",
+  "updated_at": "2026-12-14T20:17:34.514Z",
   "added": [
     {
       "name": "Raheim Sanders",
       "position": "RB",
       "team": "CLE",
-      "adds_48h": 1637024,
+      "adds_48h": 1626880,
       "injury_status": null,
       "sleeper_id": "12472",
       "espn_id": null
@@ -14,7 +14,7 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "adds_48h": 968008,
+      "adds_48h": 1070480,
       "injury_status": null,
       "sleeper_id": "8205",
       "espn_id": null
@@ -23,8 +23,8 @@
       "name": "Sione Vaki",
       "position": "RB",
       "team": "DET",
-      "adds_48h": 879256,
-      "injury_status": null,
+      "adds_48h": 794948,
+      "injury_status": "Out",
       "sleeper_id": "11729",
       "espn_id": null
     },
@@ -32,7 +32,7 @@
       "name": "Dylan Sampson",
       "position": "RB",
       "team": "CLE",
-      "adds_48h": 634845,
+      "adds_48h": 347920,
       "injury_status": null,
       "sleeper_id": "12469",
       "espn_id": null
@@ -41,208 +41,208 @@
       "name": "Brenton Strange",
       "position": "TE",
       "team": "JAX",
-      "adds_48h": 354348,
+      "adds_48h": 346365,
       "injury_status": null,
       "sleeper_id": "9480",
+      "espn_id": null
+    },
+    {
+      "name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "adds_48h": 337758,
+      "injury_status": null,
+      "sleeper_id": "8111",
       "espn_id": null
     },
     {
       "name": "Salvon Ahmed",
       "position": "RB",
       "team": "CHI",
-      "adds_48h": 261667,
+      "adds_48h": 263172,
       "injury_status": null,
       "sleeper_id": "6918",
       "espn_id": 4243315
     },
     {
-      "name": "Cade Otton",
-      "position": "TE",
-      "team": "TB",
-      "adds_48h": 218316,
-      "injury_status": null,
-      "sleeper_id": "8111",
-      "espn_id": null
-    },
-    {
       "name": "Kyle Monangai",
       "position": "RB",
       "team": "CHI",
-      "adds_48h": 201354,
+      "adds_48h": 199092,
       "injury_status": null,
       "sleeper_id": "12534",
-      "espn_id": null
-    },
-    {
-      "name": "Fernando Mendoza",
-      "position": "QB",
-      "team": "LV",
-      "adds_48h": 170144,
-      "injury_status": null,
-      "sleeper_id": "13269",
-      "espn_id": null
-    },
-    {
-      "name": "Matt Gay",
-      "position": "K",
-      "team": "LV",
-      "adds_48h": 164195,
-      "injury_status": null,
-      "sleeper_id": "6083",
-      "espn_id": 4249087
-    },
-    {
-      "name": "Tyler Higbee",
-      "position": "TE",
-      "team": "LAR",
-      "adds_48h": 145422,
-      "injury_status": null,
-      "sleeper_id": "3271",
-      "espn_id": 2573401
-    },
-    {
-      "name": "Konata Mumpfield",
-      "position": "WR",
-      "team": "LAR",
-      "adds_48h": 139041,
-      "injury_status": null,
-      "sleeper_id": "12718",
-      "espn_id": null
-    },
-    {
-      "name": "Tre Tucker",
-      "position": "WR",
-      "team": "LV",
-      "adds_48h": 129396,
-      "injury_status": null,
-      "sleeper_id": "10213",
       "espn_id": null
     },
     {
       "name": "Shedeur Sanders",
       "position": "QB",
       "team": "CLE",
-      "adds_48h": 129304,
+      "adds_48h": 152024,
       "injury_status": null,
       "sleeper_id": "12524",
       "espn_id": null
     },
     {
-      "name": "Omar Cooper Jr.",
-      "position": "WR",
-      "team": "NYJ",
-      "adds_48h": 111496,
-      "injury_status": null,
-      "sleeper_id": "13276",
-      "espn_id": null
-    },
-    {
-      "name": "Justin Tucker",
-      "position": "K",
-      "team": "KC",
-      "adds_48h": 110172,
-      "injury_status": null,
-      "sleeper_id": "1264",
-      "espn_id": 15683
-    },
-    {
-      "name": "Emanuel Wilson",
-      "position": "RB",
-      "team": "SEA",
-      "adds_48h": 108918,
-      "injury_status": null,
-      "sleeper_id": "11435",
-      "espn_id": null
-    },
-    {
-      "name": "Michael Mayer",
-      "position": "TE",
+      "name": "Fernando Mendoza",
+      "position": "QB",
       "team": "LV",
-      "adds_48h": 106326,
+      "adds_48h": 149120,
       "injury_status": null,
-      "sleeper_id": "9482",
+      "sleeper_id": "13269",
+      "espn_id": null
+    },
+    {
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "team": "LAR",
+      "adds_48h": 147600,
+      "injury_status": null,
+      "sleeper_id": "3271",
+      "espn_id": 2573401
+    },
+    {
+      "name": "Xavier Hutchinson",
+      "position": "WR",
+      "team": "HOU",
+      "adds_48h": 142513,
+      "injury_status": null,
+      "sleeper_id": "10218",
+      "espn_id": null
+    },
+    {
+      "name": "Matt Gay",
+      "position": "K",
+      "team": "LV",
+      "adds_48h": 141125,
+      "injury_status": null,
+      "sleeper_id": "6083",
+      "espn_id": 4249087
+    },
+    {
+      "name": "Tre Tucker",
+      "position": "WR",
+      "team": "LV",
+      "adds_48h": 136122,
+      "injury_status": null,
+      "sleeper_id": "10213",
+      "espn_id": null
+    },
+    {
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "team": "LAR",
+      "adds_48h": 134064,
+      "injury_status": null,
+      "sleeper_id": "12718",
+      "espn_id": null
+    },
+    {
+      "name": "Ted Hurst III",
+      "position": "WR",
+      "team": "TB",
+      "adds_48h": 119202,
+      "injury_status": null,
+      "sleeper_id": "13317",
       "espn_id": null
     },
     {
       "name": "Pat Bryant",
       "position": "WR",
       "team": "DEN",
-      "adds_48h": 100552,
+      "adds_48h": 117104,
       "injury_status": null,
       "sleeper_id": "12492",
       "espn_id": null
     },
     {
-      "name": "Jaylen Wright",
+      "name": "Emanuel Wilson",
       "position": "RB",
-      "team": "MIA",
-      "adds_48h": 100516,
+      "team": "SEA",
+      "adds_48h": 111708,
       "injury_status": null,
-      "sleeper_id": "11643",
+      "sleeper_id": "11435",
       "espn_id": null
     },
     {
-      "name": "Audric Estime",
-      "position": "RB",
-      "team": "NO",
-      "adds_48h": 96045,
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
+      "adds_48h": 108626,
       "injury_status": null,
-      "sleeper_id": "11579",
+      "sleeper_id": "9754",
+      "espn_id": null
+    },
+    {
+      "name": "Justin Tucker",
+      "position": "K",
+      "team": "KC",
+      "adds_48h": 94878,
+      "injury_status": null,
+      "sleeper_id": "1264",
+      "espn_id": 15683
+    },
+    {
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "adds_48h": 93645,
+      "injury_status": null,
+      "sleeper_id": "9482",
+      "espn_id": null
+    },
+    {
+      "name": "Tommy Tremble",
+      "position": "TE",
+      "team": "CAR",
+      "adds_48h": 89580,
+      "injury_status": null,
+      "sleeper_id": "7694",
+      "espn_id": null
+    },
+    {
+      "name": "Omar Cooper Jr.",
+      "position": "WR",
+      "team": "NYJ",
+      "adds_48h": 76816,
+      "injury_status": null,
+      "sleeper_id": "13276",
+      "espn_id": null
+    },
+    {
+      "name": "Josh Cameron",
+      "position": "WR",
+      "team": "JAX",
+      "adds_48h": 75552,
+      "injury_status": null,
+      "sleeper_id": "13394",
+      "espn_id": null
+    },
+    {
+      "name": "Jason Sanders",
+      "position": "K",
+      "team": "NYJ",
+      "adds_48h": 74710,
+      "injury_status": null,
+      "sleeper_id": "5119",
+      "espn_id": 3124679
+    },
+    {
+      "name": "Chris Rodriguez Jr.",
+      "position": "RB",
+      "team": "JAX",
+      "adds_48h": 73980,
+      "injury_status": null,
+      "sleeper_id": "10219",
       "espn_id": null
     },
     {
       "name": "Cairo Santos",
       "position": "K",
       "team": "CHI",
-      "adds_48h": 88214,
+      "adds_48h": 69776,
       "injury_status": null,
       "sleeper_id": "2020",
       "espn_id": 17427
-    },
-    {
-      "name": "Xavier Hutchinson",
-      "position": "WR",
-      "team": "HOU",
-      "adds_48h": 87892,
-      "injury_status": null,
-      "sleeper_id": "10218",
-      "espn_id": null
-    },
-    {
-      "name": "Treylon Burks",
-      "position": "WR",
-      "team": "WAS",
-      "adds_48h": 76370,
-      "injury_status": null,
-      "sleeper_id": "8135",
-      "espn_id": null
-    },
-    {
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "adds_48h": 69804,
-      "injury_status": null,
-      "sleeper_id": "11603",
-      "espn_id": null
-    },
-    {
-      "name": "Keaton Mitchell",
-      "position": "RB",
-      "team": "LAC",
-      "adds_48h": 63990,
-      "injury_status": null,
-      "sleeper_id": "9511",
-      "espn_id": null
-    },
-    {
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "adds_48h": 60084,
-      "injury_status": null,
-      "sleeper_id": "5995",
-      "espn_id": 4038441
     }
   ],
   "dropped": [
@@ -250,7 +250,7 @@
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "drops_48h": 616491,
+      "drops_48h": 630972,
       "injury_status": "Out",
       "sleeper_id": "2505",
       "espn_id": 2576925
@@ -259,7 +259,7 @@
       "name": "Devin Singletary",
       "position": "RB",
       "team": "NYG",
-      "drops_48h": 453213,
+      "drops_48h": 378801,
       "injury_status": null,
       "sleeper_id": "6130",
       "espn_id": 4040761
@@ -268,16 +268,25 @@
       "name": "Chris Rodriguez Jr.",
       "position": "RB",
       "team": "JAX",
-      "drops_48h": 296748,
+      "drops_48h": 273420,
       "injury_status": null,
       "sleeper_id": "10219",
+      "espn_id": null
+    },
+    {
+      "name": "Sione Vaki",
+      "position": "RB",
+      "team": "DET",
+      "drops_48h": 261506,
+      "injury_status": "Out",
+      "sleeper_id": "11729",
       "espn_id": null
     },
     {
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
-      "drops_48h": 198072,
+      "drops_48h": 185556,
       "injury_status": null,
       "sleeper_id": "13322",
       "espn_id": null
@@ -286,7 +295,7 @@
       "name": "David Montgomery",
       "position": "RB",
       "team": "HOU",
-      "drops_48h": 173076,
+      "drops_48h": 149478,
       "injury_status": "IR",
       "sleeper_id": "5892",
       "espn_id": 4035538
@@ -295,61 +304,61 @@
       "name": "Isiah Pacheco",
       "position": "RB",
       "team": "DET",
-      "drops_48h": 150176,
+      "drops_48h": 144640,
       "injury_status": null,
       "sleeper_id": "8205",
       "espn_id": null
     },
     {
-      "name": "Sean Tucker",
+      "name": "Emmett Johnson",
       "position": "RB",
-      "team": "TB",
-      "drops_48h": 123039,
+      "team": "KC",
+      "drops_48h": 143874,
       "injury_status": null,
-      "sleeper_id": "9506",
+      "sleeper_id": "13337",
       "espn_id": null
     },
     {
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
-      "drops_48h": 121079,
+      "drops_48h": 138810,
       "injury_status": null,
       "sleeper_id": "9225",
       "espn_id": null
     },
     {
-      "name": "Jordyn Tyson",
-      "position": "WR",
-      "team": "NO",
-      "drops_48h": 120864,
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "drops_48h": 125325,
       "injury_status": null,
-      "sleeper_id": "13281",
+      "sleeper_id": "9482",
       "espn_id": null
     },
     {
       "name": "Emanuel Wilson",
       "position": "RB",
       "team": "SEA",
-      "drops_48h": 118944,
+      "drops_48h": 121446,
       "injury_status": null,
       "sleeper_id": "11435",
       "espn_id": null
     },
     {
-      "name": "Chimere Dike",
+      "name": "Malachi Fields",
       "position": "WR",
-      "team": "TEN",
-      "drops_48h": 115182,
-      "injury_status": "IR",
-      "sleeper_id": "12540",
+      "team": "NYG",
+      "drops_48h": 119660,
+      "injury_status": null,
+      "sleeper_id": "13285",
       "espn_id": null
     },
     {
       "name": "Ryan Flournoy",
       "position": "WR",
       "team": "DAL",
-      "drops_48h": 115168,
+      "drops_48h": 119528,
       "injury_status": null,
       "sleeper_id": "11783",
       "espn_id": null
@@ -358,144 +367,144 @@
       "name": "Alvin Kamara",
       "position": "RB",
       "team": "NO",
-      "drops_48h": 110016,
+      "drops_48h": 111400,
       "injury_status": null,
       "sleeper_id": "4035",
       "espn_id": 3054850
     },
     {
-      "name": "Emmett Johnson",
-      "position": "RB",
-      "team": "KC",
-      "drops_48h": 109935,
-      "injury_status": null,
-      "sleeper_id": "13337",
-      "espn_id": null
-    },
-    {
       "name": "Brandon Aubrey",
       "position": "K",
       "team": "DAL",
-      "drops_48h": 107114,
+      "drops_48h": 109536,
       "injury_status": null,
       "sleeper_id": "11533",
       "espn_id": null
     },
     {
-      "name": "Jadarian Price",
+      "name": "Sean Tucker",
       "position": "RB",
-      "team": "SEA",
-      "drops_48h": 105363,
-      "injury_status": "IR",
-      "sleeper_id": "13286",
+      "team": "TB",
+      "drops_48h": 104796,
+      "injury_status": null,
+      "sleeper_id": "9506",
       "espn_id": null
     },
     {
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "drops_48h": 104706,
-      "injury_status": null,
-      "sleeper_id": "5995",
-      "espn_id": 4038441
-    },
-    {
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "drops_48h": 103995,
-      "injury_status": null,
-      "sleeper_id": "9482",
-      "espn_id": null
-    },
-    {
-      "name": "Kyle Pitts Sr.",
-      "position": "TE",
-      "team": "ATL",
-      "drops_48h": 101927,
-      "injury_status": null,
-      "sleeper_id": "7553",
-      "espn_id": null
-    },
-    {
-      "name": "Malachi Fields",
+      "name": "Chimere Dike",
       "position": "WR",
-      "team": "NYG",
-      "drops_48h": 101525,
-      "injury_status": null,
-      "sleeper_id": "13285",
+      "team": "TEN",
+      "drops_48h": 103518,
+      "injury_status": "IR",
+      "sleeper_id": "12540",
       "espn_id": null
     },
     {
-      "name": "Sione Vaki",
-      "position": "RB",
-      "team": "DET",
-      "drops_48h": 89999,
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
+      "drops_48h": 102768,
       "injury_status": null,
-      "sleeper_id": "11729",
+      "sleeper_id": "11557",
       "espn_id": null
     },
     {
       "name": "AJ Barner",
       "position": "TE",
       "team": "SEA",
-      "drops_48h": 82422,
+      "drops_48h": 100458,
       "injury_status": null,
       "sleeper_id": "11603",
       "espn_id": null
     },
     {
-      "name": "Tyler Shough",
-      "position": "QB",
-      "team": "NO",
-      "drops_48h": 76336,
-      "injury_status": "Out",
-      "sleeper_id": "12545",
-      "espn_id": null
-    },
-    {
-      "name": "Ollie Gordon II",
+      "name": "Jadarian Price",
       "position": "RB",
-      "team": "MIA",
-      "drops_48h": 75068,
-      "injury_status": "Out",
-      "sleeper_id": "12495",
+      "team": "SEA",
+      "drops_48h": 98163,
+      "injury_status": "IR",
+      "sleeper_id": "13286",
       "espn_id": null
     },
     {
-      "name": "Courtland Sutton",
+      "name": "Jordyn Tyson",
       "position": "WR",
-      "team": "DEN",
-      "drops_48h": 74619,
+      "team": "NO",
+      "drops_48h": 95472,
       "injury_status": null,
-      "sleeper_id": "5045",
-      "espn_id": 3128429
+      "sleeper_id": "13281",
+      "espn_id": null
     },
     {
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "team": "CLE",
-      "drops_48h": 74115,
+      "name": "Kyle Pitts Sr.",
+      "position": "TE",
+      "team": "ATL",
+      "drops_48h": 89005,
       "injury_status": null,
-      "sleeper_id": "6783",
-      "espn_id": 4241463
+      "sleeper_id": "7553",
+      "espn_id": null
+    },
+    {
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "team": "LV",
+      "drops_48h": 86544,
+      "injury_status": null,
+      "sleeper_id": "13269",
+      "espn_id": null
+    },
+    {
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "drops_48h": 85032,
+      "injury_status": null,
+      "sleeper_id": "5995",
+      "espn_id": 4038441
+    },
+    {
+      "name": "Matthew Stafford",
+      "position": "QB",
+      "team": "LAR",
+      "drops_48h": 83745,
+      "injury_status": null,
+      "sleeper_id": "421",
+      "espn_id": 12483
+    },
+    {
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "team": "TB",
+      "drops_48h": 83728,
+      "injury_status": null,
+      "sleeper_id": "6650",
+      "espn_id": 3150744
     },
     {
       "name": "Tank Dell",
       "position": "WR",
       "team": "HOU",
-      "drops_48h": 72776,
+      "drops_48h": 78544,
       "injury_status": null,
       "sleeper_id": "9502",
       "espn_id": null
     },
     {
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "team": "CLE",
-      "drops_48h": 68032,
+      "name": "Omar Cooper Jr.",
+      "position": "WR",
+      "team": "NYJ",
+      "drops_48h": 76968,
       "injury_status": null,
-      "sleeper_id": "12472",
+      "sleeper_id": "13276",
+      "espn_id": null
+    },
+    {
+      "name": "Konata Mumpfield",
+      "position": "WR",
+      "team": "LAR",
+      "drops_48h": 76806,
+      "injury_status": null,
+      "sleeper_id": "12718",
       "espn_id": null
     }
   ]

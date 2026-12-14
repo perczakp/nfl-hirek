@@ -1,1 +1,1 @@
-Ez egy nfl fantasy játékosok számára készül kisegítő oldal.
+Ez egy nfl fantasy játékosok számára készült kisegítő oldal.
